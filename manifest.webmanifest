@@ -1,0 +1,9 @@
+{
+  "name": "BanglarBhumi Editor",
+  "short_name": "BanglarBhumi",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f172a",
+  "description": "Standalone web app for Dag and Khatian land record layouts and A4 print/PDF."
+}
